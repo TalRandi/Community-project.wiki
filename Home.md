@@ -1,2 +1,14 @@
 
-test
+# About
+
+Mahshava Tova Association was established in 2003 with the aim of reducing social disparities through access to technology.
+The association develops, operates and leads technological programs within the country for populations from all over society, 
+with an emphasis on the social and geographical periphery in Israel.
+
+
+# Project's aim
+
+Building a platform for sharing the products of the participants in the courses.
+The site built will be responsive to desktop and mobile. Through the website, students will be able to access study information, and instructors will be able to upload information and works to students.
+The site will allow students to respond and receive feedback from their classmates about their work.
+There will also be an admin approach that will allow managers in the association to add and remove guides and other various management actions.
