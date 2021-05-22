@@ -19,23 +19,26 @@ There will also be an admin approach that will allow managers in the association
 
 ## Requirements
 
+
+
+
 Functional:
-•	Admin should be able to add instructor.
-•	Admin should be able to remove instructor.
-•	Instructor should be able to add student.
-•	The system should display the content.
-•	The system should support different type of users.
-•	The system should provide different permissions.
-•	The system should be compatible with browsers: Chrome, Edge.
-•	The system should be responsive and supported by mobile (IOS, Android) and desktop.
-•	The system displays the content in Hebrew.
+*	Admin should be able to add instructor.
+*	Admin should be able to remove instructor.
+*	Instructor should be able to add student.
+*	The system should display the content.
+*	The system should support different type of users.
+*	The system should provide different permissions.
+*	The system should be compatible with browsers: Chrome, Edge.
+*	The system should be responsive and supported by mobile (IOS, Android) and desktop.
+*	The system displays the content in Hebrew.
 
 
 
 Non-Functional:
-•	Ease of use for all range of ages. (6-86)
-•	System will support up to 10GB of storage. (Upgradeable).
-•	The data security supplied by firebase (Google).
+*	Ease of use for all range of ages. (6-86)
+*	System will support up to 10GB of storage. (Upgradeable).
+*	The data security supplied by firebase (Google).
 
 
 ## Deployment diagram
