@@ -1,1 +1,1 @@
-![das](file:///C:/Users/TalRa/Desktop/WhatsApp%20Image%202021-05-22%20at%2011.45.03.jpeg)
+![a](https://www.linkpicture.com/view.php?img=LPic60a8ca097e2651497939940)
