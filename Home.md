@@ -16,3 +16,7 @@ There will also be an admin approach that will allow managers in the association
 ## Use Case diagram
 
 [![image](https://www.linkpicture.com/q/use-case.jpeg)](https://www.linkpicture.com/view.php?img=LPic60a8cb4a4d2f955962830)
+
+## Deployment diagram
+
+[![image](https://www.linkpicture.com/q/deployment-diagram.jpeg)](https://www.linkpicture.com/view.php?img=LPic60a8cb84b43511341714680)
